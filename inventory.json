@@ -1,7 +1,7 @@
 {
   "dealership": "Signature Mazda",
-  "generated_at": "2026-12-09T20:01:07",
-  "vehicle_count": 159,
+  "generated_at": "2026-12-09T21:05:50",
+  "vehicle_count": 166,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -898,16 +898,6 @@
     },
     {
       "name": "New 2026 Mazda CX-30 New Gx Awdin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/594ddc27ad2a.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 31495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-30 New Gx Awdin Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/4bff274690f0.html",
       "year": 2026,
       "make": "Mazda",
@@ -934,16 +924,6 @@
       "model": "CX-30",
       "condition": "new",
       "price": 31395.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Mazda CX-30 New Gx Awdin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/9d5bb7c3adff.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "new",
-      "price": 31495.0,
       "price_currency": "CAD"
     },
     {
@@ -1077,6 +1057,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Mazda CX-30 Gs Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/7ffa86461c13.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 33895.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Mazda CX-30 Gx Awdin Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/507838c6b34d.html",
       "year": 2026,
@@ -1107,6 +1097,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Mazda CX-30 Gs Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/2396e2be0209.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 33895.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Mazda CX-30 Gx Awdin Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/4360607e2b9f.html",
       "year": 2026,
@@ -1114,6 +1114,26 @@
       "model": "CX-30",
       "condition": "new",
       "price": 31495.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 Gs Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/5241e6da0c10.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 33895.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 Gs Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/a3128605271c.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 33895.0,
       "price_currency": "CAD"
     },
     {
@@ -1127,6 +1147,26 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Mazda CX-30 Gx Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/db019ff97976.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 30995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Mazda CX-30 Gx Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/f58a93d000a9.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "new",
+      "price": 31295.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Mazda3 Sportin Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/0baa1a6162a4.html",
       "year": 2026,
@@ -1137,13 +1177,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Mazda3 Gs Atin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/811e89606864.html",
+      "name": "New 2026 Mazda3 Gs Auto I-Activ Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/4107f5e94f88.html",
       "year": 2026,
       "make": "Mazda3",
-      "model": "Gs Atin Richmond",
+      "model": "Gs Auto I-Activ Awdin Richmond",
       "condition": "new",
-      "price": 31945.0,
+      "price": 33945.0,
       "price_currency": "CAD"
     },
     {
@@ -1437,6 +1477,16 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Mazda3 Sport Gx Auto Fwdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/83cb9d74bcff.html",
+      "year": 2026,
+      "make": "Mazda3",
+      "model": "Sport Gx Auto Fwdin Richmond",
+      "condition": "new",
+      "price": 27595.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Mazda3in Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/c8b132b581d9.html",
       "year": 2026,
@@ -1444,6 +1494,26 @@
       "model": "Richmond",
       "condition": "new",
       "price": 27740.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda3 Gx Atin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/7d66e815ece9.html",
+      "year": 2027,
+      "make": "Mazda3",
+      "model": "Gx Atin Richmond",
+      "condition": "new",
+      "price": 26150.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mazda3 Gx Atin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/0668bbf68ec4.html",
+      "year": 2027,
+      "make": "Mazda3",
+      "model": "Gx Atin Richmond",
+      "condition": "new",
+      "price": 25750.0,
       "price_currency": "CAD"
     }
   ]
