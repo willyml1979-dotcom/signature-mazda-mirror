@@ -1,7 +1,7 @@
 {
   "dealership": "Signature Mazda",
-  "generated_at": "2026-11-18T12:45:07",
-  "vehicle_count": 188,
+  "generated_at": "2026-12-09T20:01:07",
+  "vehicle_count": 159,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,24 +27,24 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford F-150 2020 for salein Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c573a4b6041a.html",
+      "name": "Volkswagen Golf 2018 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/ae3215d190b1.html",
       "condition": "used",
-      "price": 59990.0,
+      "price": 16990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Corolla 2020 for salein Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/9b34f1883661.html",
+      "name": "Chevrolet Camaro 2019 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/4989ebb3c90d.html",
       "condition": "used",
-      "price": 22990.0,
+      "price": 28990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Tacoma 2020 for salein Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/26316db33652.html",
+      "name": "Mazda CX-3 2019 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/3420025b3fff.html",
       "condition": "used",
-      "price": 41890.0,
+      "price": 22890.0,
       "price_currency": "CAD"
     },
     {
@@ -55,10 +55,10 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Corolla Hatchback 2021 for salein Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/454b580b9fbf.html",
+      "name": "Mazda CX-9 2021 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/a19c3c16e9af.html",
       "condition": "used",
-      "price": 19990.0,
+      "price": 30890.0,
       "price_currency": "CAD"
     },
     {
@@ -66,6 +66,20 @@
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/1736a764b254.html",
       "condition": "used",
       "price": 29990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Tesla Model Y 2022 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/9554ec97884e.html",
+      "condition": "used",
+      "price": 46990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2022 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/84e5c602733b.html",
+      "condition": "used",
+      "price": 24990.0,
       "price_currency": "CAD"
     },
     {
@@ -90,10 +104,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Tesla Model Y 2023 for salein Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/94f2ea288e94.html",
+      "name": "Mazda CX-9 2023 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/0e21fdee87ab.html",
       "condition": "used",
-      "price": 41986.0,
+      "price": 30990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Taos 2023 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c3c480c5593f.html",
+      "condition": "used",
+      "price": 26990.0,
       "price_currency": "CAD"
     },
     {
@@ -139,6 +160,13 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Ford Escape 2025 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/4bf906d6dbdc.html",
+      "condition": "used",
+      "price": 38990.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda CX-30 2025 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/86a82094d0de.html",
       "condition": "used",
@@ -160,17 +188,31 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-50 Hybrid 2025 for salein Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/6c7b548a632c.html",
-      "condition": "used",
-      "price": 47990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda CX-70 PHEV 2025 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/b2c87007ffa8.html",
       "condition": "used",
       "price": 46990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-90 MHEV 2025 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/1e6e19338895.html",
+      "condition": "used",
+      "price": 54185.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-90 PHEV 2025 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/cf857383283a.html",
+      "condition": "used",
+      "price": 44990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Kicks 2025 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/fbdb9e673ddf.html",
+      "condition": "used",
+      "price": 26990.0,
       "price_currency": "CAD"
     },
     {
@@ -191,14 +233,14 @@
       "name": "Ford Mustang 2026 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/513539febb3b.html",
       "condition": "used",
-      "price": 46990.0,
+      "price": 43990.0,
       "price_currency": "CAD"
     },
     {
       "name": "Hyundai Santa Fe 2026 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/45a4645a8a0a.html",
       "condition": "used",
-      "price": 42990.0,
+      "price": 41990.0,
       "price_currency": "CAD"
     },
     {
@@ -220,6 +262,13 @@
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/28fea9813a92.html",
       "condition": "used",
       "price": 32990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2026 for salein Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/d33401253471.html",
+      "condition": "used",
+      "price": 33990.0,
       "price_currency": "CAD"
     },
     {
@@ -328,43 +377,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Mazda3 Gt At | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/38d2d97ce960.html",
-      "year": 2012,
-      "make": "Mazda3",
-      "model": "Gt At",
+      "name": "2015 Chevrolet Corvette Z51in Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/b97f6bf07249.html",
+      "year": 2015,
+      "make": "Chevrolet",
+      "model": "Corvette",
       "condition": "used",
-      "price": 12990.0,
+      "price": 54990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2012 Mazda3 Gt At | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/355d74cdb5d1.html",
-      "year": 2012,
-      "make": "Mazda3",
-      "model": "Gt At",
+      "name": "2015 Chevrolet Corvette Z51in Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/ec0488bd7be9.html",
+      "year": 2015,
+      "make": "Chevrolet",
+      "model": "Corvette",
       "condition": "used",
-      "price": 12990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mazda CX-5 Gt Awd At | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c1b1eff293a6.html",
-      "year": 2017,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 22990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Mazda CX-5 Gt Awd At | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/23a4a5182e71.html",
-      "year": 2017,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 22990.0,
+      "price": 54990.0,
       "price_currency": "CAD"
     },
     {
@@ -388,26 +417,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Land Rover Range Rover Sport V6 Td6 Se 2in Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/ff609c6e7092.html",
-      "year": 2019,
-      "make": "Land",
-      "model": "Rover Range Rover Sport V6 Td6 Se 2in Richmond",
-      "condition": "used",
-      "price": 32990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Land Rover Range Rover Sport V6 Td6 Se 2in Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/fa9a63438ee9.html",
-      "year": 2019,
-      "make": "Land",
-      "model": "Rover Range Rover Sport V6 Td6 Se 2in Richmond",
-      "condition": "used",
-      "price": 32990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Mercedes-Benz GLA 250 4matic Suv | No Accidentsin Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/de13ca8df793.html",
       "year": 2019,
@@ -428,23 +437,43 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota Corolla Hatch Cvtin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/670bf20f74ba.html",
+      "name": "2020 Land Rover Defender 110 P400 Se 2in Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/26f48fa1dde8.html",
       "year": 2020,
-      "make": "Toyota",
-      "model": "Corolla Hatch Cvtin Richmond",
+      "make": "Land",
+      "model": "Rover Defender 110 P400 Se 2in Richmond",
       "condition": "used",
-      "price": 22990.0,
+      "price": 39990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Toyota Corolla Hatch Cvtin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c4d5a74b8f2a.html",
+      "name": "2020 Land Rover Defender 110 P400 Se 2in Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/fcbbaf91d475.html",
       "year": 2020,
-      "make": "Toyota",
-      "model": "Corolla Hatch Cvtin Richmond",
+      "make": "Land",
+      "model": "Rover Defender 110 P400 Se 2in Richmond",
       "condition": "used",
-      "price": 22990.0,
+      "price": 39990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Jeep Wrangler 4xe Rubicon | No Accidentsin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c578ca7c86b6.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 39990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Jeep Wrangler 4xe Rubicon | No Accidentsin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/00d32b1e8e6d.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 39990.0,
       "price_currency": "CAD"
     },
     {
@@ -459,57 +488,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mazda CX-9 Signature 2 | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/5546658283a0.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-9",
-      "condition": "used",
-      "price": 32990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-9 Signature 2 | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/5b0e692ccc9d.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-9",
-      "condition": "used",
-      "price": 32990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-9 Gt Awd | No Accidents | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/28fe52ebea1d.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-9",
-      "condition": "used",
-      "price": 30890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-9 Gt Awd | No Accidents | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/9c0639d14813.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-9",
-      "condition": "used",
-      "price": 30890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mazda CX-9 ",
-      "vin": "JM3TCBEY7M0531644",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/a19c3c16e9af.html",
-      "year": 2021,
-      "make": "Mazda",
-      "model": "CX-9",
-      "condition": "used",
-      "price": 32990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Mazda CX-30 ",
       "vin": "3MVDMBDL6MM205121",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/a7bd8354f3ae.html",
@@ -518,46 +496,6 @@
       "model": "CX-30",
       "condition": "new",
       "price": 25999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Toyota Corolla Hatchback CVT | No Accidentsin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/4de6bfbca631.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "Corolla Hatchback CVT",
-      "condition": "used",
-      "price": 19990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Toyota Corolla Hatchback CVT | No Accidentsin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/45ff6fcfa61a.html",
-      "year": 2021,
-      "make": "Toyota",
-      "model": "Corolla Hatchback CVT",
-      "condition": "used",
-      "price": 19990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Audi Q3 45 2.0t Technik | No Accidentsin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/7a498bb6e8a6.html",
-      "year": 2022,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Audi Q3 45 2.0t Technik | No Accidentsin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/3aa224de5236.html",
-      "year": 2022,
-      "make": "Audi",
-      "model": "Q3",
-      "condition": "used",
-      "price": 29990.0,
       "price_currency": "CAD"
     },
     {
@@ -583,34 +521,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Mazda3 Gt At Awd | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/a70c27b120f3.html",
+      "name": "2022 Mercedes-Benz S 500 4matic Sedanin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/163734b65976.html",
       "year": 2022,
-      "make": "Mazda3",
-      "model": "Gt At Awd",
+      "make": "Mercedes-Benz",
+      "model": "S 500 4matic Sedanin Richmond",
       "condition": "used",
-      "price": 27995.0,
+      "price": 84990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Mazda3 Gt At Awd | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/7d1c33b9b1b2.html",
+      "name": "2022 Mercedes-Benz S 500 4matic Sedanin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/d03d24487683.html",
       "year": 2022,
-      "make": "Mazda3",
-      "model": "Gt At Awd",
+      "make": "Mercedes-Benz",
+      "model": "S 500 4matic Sedanin Richmond",
       "condition": "used",
-      "price": 27995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Tesla Model Y ",
-      "vin": "7SAYGDEEXNF486290",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/9554ec97884e.html",
-      "year": 2022,
-      "make": "Tesla",
-      "model": "Model Y",
-      "condition": "used",
-      "price": 48990.0,
+      "price": 84990.0,
       "price_currency": "CAD"
     },
     {
@@ -656,43 +583,23 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda CX-30 Gs Awd At | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/656486fdf05e.html",
+      "name": "2023 Mazda CX-50 Gt 2.5l I4 T | No Accidents | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/397a035ef6a0.html",
       "year": 2023,
       "make": "Mazda",
-      "model": "CX-30",
+      "model": "CX-50",
       "condition": "used",
-      "price": 27990.0,
+      "price": 33990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda CX-30 Gs Awd At | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/357394b261a9.html",
+      "name": "2023 Mazda CX-50 Gt 2.5l I4 T | No Accidents | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/261308d7fe4d.html",
       "year": 2023,
       "make": "Mazda",
-      "model": "CX-30",
+      "model": "CX-50",
       "condition": "used",
-      "price": 27990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda CX-5 Gs Awd At | No Accidents | Low Kilometers | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/77f75e95a9f9.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 27996.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda CX-5 Gs Awd At | No Accidents | Low Kilometers | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/7dabe5f9b532.html",
-      "year": 2023,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 27996.0,
+      "price": 33990.0,
       "price_currency": "CAD"
     },
     {
@@ -729,46 +636,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mazda3 Sport Gs At | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/f199d2c56670.html",
-      "year": 2023,
-      "make": "Mazda3",
-      "model": "Sport Gs At",
-      "condition": "used",
-      "price": 26990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda3 Sport Gs At | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/5c3045a1615c.html",
-      "year": 2023,
-      "make": "Mazda3",
-      "model": "Sport Gs At",
-      "condition": "used",
-      "price": 26990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda3 Sport Gt At Awd Turbo | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/f3182a829a95.html",
-      "year": 2023,
-      "make": "Mazda3",
-      "model": "Sport Gt At Awd Turbo",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Mazda3 Sport Gt At Awd Turbo | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/be875ced6ee7.html",
-      "year": 2023,
-      "make": "Mazda3",
-      "model": "Sport Gt At Awd Turbo",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Tesla Model Y ",
       "vin": "LRWYGDFD9PC019541",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/new/94f2ea288e94.html",
@@ -780,94 +647,83 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-30 Gs Awd | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/9c13a176de06.html",
+      "name": "2024 Dodge Charger Daytona Scat Pack Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/cf68e98c0fd0.html",
       "year": 2024,
-      "make": "Mazda",
-      "model": "CX-30",
+      "make": "Dodge",
+      "model": "Charger",
       "condition": "used",
-      "price": 28890.0,
+      "price": 57990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-30 Gs Awd | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/3dd30aaa16b4.html",
+      "name": "2024 Dodge Charger Daytona Scat Pack Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/e9cc16aa16d5.html",
       "year": 2024,
-      "make": "Mazda",
-      "model": "CX-30",
+      "make": "Dodge",
+      "model": "Charger",
       "condition": "used",
-      "price": 28890.0,
+      "price": 57990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-90 MHEV Gs-L | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/8b55cd46d222.html",
+      "name": "2024 Mazda CX-50 Gt Awd | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/89adf5adf7ca.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-50",
+      "condition": "used",
+      "price": 36990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-50 Gt Awd | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/77657ae55718.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-50",
+      "condition": "used",
+      "price": 36990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-90 MHEV Signature | No Accidents | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/726aa88aff14.html",
       "year": 2024,
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "used",
-      "price": 33990.0,
+      "price": 46990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-90 MHEV Gs-L | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/1cb5f9e91279.html",
+      "name": "2024 Mazda CX-90 MHEV Signature | No Accidents | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/4b24f7d2b5c1.html",
       "year": 2024,
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "used",
-      "price": 33990.0,
+      "price": 46990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-90 PHEV ",
-      "vin": "JM3KKDHA9R1166734",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/40cb1d5b2c32.html",
+      "name": "2024 Mazda CX-90 MHEV Signature | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/b822121b6208.html",
       "year": 2024,
       "make": "Mazda",
-      "model": "CX-90 PHEV",
+      "model": "CX-90 MHEV",
       "condition": "used",
-      "price": 43990.0,
+      "price": 42990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda3 Gt Turbo Auto I | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/ebb9df617e63.html",
+      "name": "2024 Mazda CX-90 MHEV Signature | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/d828af4a824f.html",
       "year": 2024,
-      "make": "Mazda3",
-      "model": "Gt Turbo Auto I",
+      "make": "Mazda",
+      "model": "CX-90 MHEV",
       "condition": "used",
-      "price": 27990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda3 Gt Turbo Auto I | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/02f3dcd89506.html",
-      "year": 2024,
-      "make": "Mazda3",
-      "model": "Gt Turbo Auto I",
-      "condition": "used",
-      "price": 27990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda3 Gt Auto I-Activ Awd | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/3076d9824ba8.html",
-      "year": 2024,
-      "make": "Mazda3",
-      "model": "Gt Auto I-Activ Awd",
-      "condition": "used",
-      "price": 28990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda3 Gt Auto I-Activ Awd | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/a3031eb17aba.html",
-      "year": 2024,
-      "make": "Mazda3",
-      "model": "Gt Auto I-Activ Awd",
-      "condition": "used",
-      "price": 28990.0,
+      "price": 42990.0,
       "price_currency": "CAD"
     },
     {
@@ -891,26 +747,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda3 Sport Gt Turbo Auto I | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/06cdae9125d4.html",
-      "year": 2024,
-      "make": "Mazda3",
-      "model": "Sport Gt Turbo Auto I",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda3 Sport Gt Turbo Auto I | One Owner | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/0ef2d23c23d5.html",
-      "year": 2024,
-      "make": "Mazda3",
-      "model": "Sport Gt Turbo Auto I",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Volkswagen Jetta Highline 1.5 T 8sp | One Ownerin Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/02baf0c41f5b.html",
       "year": 2024,
@@ -931,120 +767,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-30 Gs Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/17ed78d29a9f.html",
+      "name": "2025 Mazda CX-5 New Gt Awdin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/457619104fce.html",
       "year": 2025,
       "make": "Mazda",
-      "model": "CX-30",
+      "model": "CX-5",
       "condition": "used",
-      "price": 31990.0,
+      "price": 40185.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda CX-30 Gs Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/729245f7495a.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 31990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gx Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/9a2f680ad736.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gx Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/45b81c4999af.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 29990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gx Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/153c6d496a85.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 28986.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gx Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/083b61a9b830.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 28986.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gx Awd | No Accidents | One Owner | Low Kilometers | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/37fe24e23d61.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 31990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gx Awd | No Accidents | One Owner | Low Kilometers | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/463cd543a516.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 31990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gs Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/fb231c7a2c83.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 32890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-30 Gs Awd | No Accidents | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c1df31ff0ee3.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-30",
-      "condition": "used",
-      "price": 32890.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-90 MHEV ",
-      "vin": "JM3KKCHD4S1210374",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/1e6e19338895.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-90 MHEV",
-      "condition": "used",
-      "price": 43990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda CX-90 PHEV ",
-      "vin": "JM3KKCHA7S1192068",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/cf857383283a.html",
+      "name": "2025 Mazda CX-90 PHEV Gs-L Awd | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/8d24b3364fca.html",
       "year": 2025,
       "make": "Mazda",
       "model": "CX-90 PHEV",
@@ -1053,43 +787,33 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda3 Gs At | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/90fb99744e69.html",
+      "name": "2025 Mazda CX-90 PHEV Gs-L Awd | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/f974094dba0e.html",
       "year": 2025,
-      "make": "Mazda3",
-      "model": "Gs At",
+      "make": "Mazda",
+      "model": "CX-90 PHEV",
       "condition": "used",
-      "price": 27990.0,
+      "price": 44990.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mazda3 Gs At | One Owner | Dealer Serviced | Certified Pre-Ownedin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/919e343de818.html",
-      "year": 2025,
-      "make": "Mazda3",
-      "model": "Gs At",
+      "name": "2026 Mazda CX-5 Gt Awd | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/5d33d1db99c4.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
       "condition": "used",
-      "price": 27990.0,
+      "price": 43890.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Volkswagen Taos Comfortline 4motionin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/1934b11c13df.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
+      "name": "2026 Mazda CX-5 Gt Awd | Certified Pre-Ownedin Richmond",
+      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/44adc491473b.html",
+      "year": 2026,
+      "make": "Mazda",
+      "model": "CX-5",
       "condition": "used",
-      "price": 27990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Volkswagen Taos Comfortline 4motionin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/5b269392aa0e.html",
-      "year": 2025,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 27990.0,
+      "price": 43890.0,
       "price_currency": "CAD"
     },
     {
@@ -1720,46 +1444,6 @@
       "model": "Richmond",
       "condition": "new",
       "price": 27740.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks Sv Awdin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/a3611eb6ef0c.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 28990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Nissan Kicks Sv Awdin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/700fb16ef45c.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "used",
-      "price": 28990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Taos Comfortline Blackin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/c92512168791.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 32990.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Volkswagen Taos Comfortline Blackin Richmond",
-      "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/4a10a70f13db.html",
-      "year": 2026,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 32990.0,
       "price_currency": "CAD"
     }
   ]
