@@ -1,6 +1,6 @@
 {
   "dealership": "Signature Mazda",
-  "generated_at": "2026-12-09T21:05:50",
+  "generated_at": "2026-12-10T21:50:06",
   "vehicle_count": 166,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -9,14 +9,14 @@
       "name": "Audi R8 2008 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/cb7661561340.html",
       "condition": "used",
-      "price": 67990.0,
+      "price": 64990.0,
       "price_currency": "CAD"
     },
     {
       "name": "Chevrolet Corvette 2015 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/d584d29014f9.html",
       "condition": "used",
-      "price": 58990.0,
+      "price": 54990.0,
       "price_currency": "CAD"
     },
     {
@@ -86,21 +86,21 @@
       "name": "Mazda CX-30 2023 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/4958092f0b7a.html",
       "condition": "used",
-      "price": 24990.0,
+      "price": 23990.0,
       "price_currency": "CAD"
     },
     {
       "name": "Mazda CX-5 2023 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/2a2cb0008b3f.html",
       "condition": "used",
-      "price": 27996.0,
+      "price": 32990.0,
       "price_currency": "CAD"
     },
     {
       "name": "Mazda CX-50 2023 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/979a0dceb5da.html",
       "condition": "used",
-      "price": 34990.0,
+      "price": 33990.0,
       "price_currency": "CAD"
     },
     {
@@ -128,7 +128,7 @@
       "name": "Mazda CX-30 2024 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/7a08501959e3.html",
       "condition": "used",
-      "price": 28890.0,
+      "price": 29890.0,
       "price_currency": "CAD"
     },
     {
@@ -191,7 +191,7 @@
       "name": "Mazda CX-70 PHEV 2025 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/b2c87007ffa8.html",
       "condition": "used",
-      "price": 46990.0,
+      "price": 44990.0,
       "price_currency": "CAD"
     },
     {
@@ -247,7 +247,7 @@
       "name": "Mazda CX-5 2026 for salein Richmond",
       "url": "https://willyml1979-dotcom.github.io/signature-mazda-mirror/used/634bbf754141.html",
       "condition": "used",
-      "price": 43890.0,
+      "price": 48195.0,
       "price_currency": "CAD"
     },
     {
@@ -403,7 +403,7 @@
       "make": "Land",
       "model": "Rover Range Rover Velar P380 Se R Dynamicin Richmond",
       "condition": "used",
-      "price": 25990.0,
+      "price": 23990.0,
       "price_currency": "CAD"
     },
     {
@@ -413,7 +413,7 @@
       "make": "Land",
       "model": "Rover Range Rover Velar P380 Se R Dynamicin Richmond",
       "condition": "used",
-      "price": 25990.0,
+      "price": 23990.0,
       "price_currency": "CAD"
     },
     {
@@ -569,7 +569,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "used",
-      "price": 24990.0,
+      "price": 23990.0,
       "price_currency": "CAD"
     },
     {
@@ -579,7 +579,7 @@
       "make": "Mazda",
       "model": "CX-30",
       "condition": "used",
-      "price": 24990.0,
+      "price": 23990.0,
       "price_currency": "CAD"
     },
     {
